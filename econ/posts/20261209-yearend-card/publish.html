@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>연말정산 카드 공제, 같은 2,250만 원 쓰고도 세금 혜택이 2배 차이 나는 이유 (2026 자녀 한도 개편)</title></head>
+<body style="margin:0;background:#ffffff;">
+<div id="copy-bar" style="position:sticky;top:0;z-index:999;background:#132640;color:#fff;padding:14px 18px;margin:-24px -20px 24px;display:flex;justify-content:space-between;align-items:center;border-radius:0 0 12px 12px;font-family:'Noto Sans KR',sans-serif;box-shadow:0 4px 16px rgba(0,0,0,0.2);">
+  <span style="font-size:14px;font-weight:700;">네이버 블로그 붙여넣기용</span>
+  <button id="copy-btn" onclick="copyRich()" style="background:#E4572E;color:#fff;border:none;padding:10px 18px;border-radius:8px;font-size:14px;font-weight:800;cursor:pointer;">서식 그대로 전체 복사</button>
+</div>
+<script>
+async function copyRich() {
+  const btn = document.getElementById('copy-btn');
+  const bar = document.getElementById('copy-bar');
+  const content = document.getElementById('post-content');
+  const html = content ? content.innerHTML : document.body.innerHTML;
+  const text = content ? content.innerText : document.body.innerText;
+  try {
+    if (navigator.clipboard && window.ClipboardItem) {
+      await navigator.clipboard.write([
+        new ClipboardItem({
+          'text/html': new Blob([html], { type: 'text/html' }),
+          'text/plain': new Blob([text], { type: 'text/plain' })
+        })
+      ]);
+      btn.textContent = '복사 완료! 블로그에 붙여넣으세요';
+      btn.style.background = '#16A34A';
+      return;
+    }
+  } catch (e) {}
+  bar.style.display = 'none';
+  const range = document.createRange();
+  range.selectNodeContents(content || document.body);
+  const sel = window.getSelection();
+  sel.removeAllRanges();
+  sel.addRange(range);
+  document.execCommand('copy');
+  sel.removeAllRanges();
+  bar.style.display = 'flex';
+  btn.textContent = '복사 완료! 블로그에 붙여넣으세요';
+  btn.style.background = '#16A34A';
+}
+</script>
+<div id="post-content">
+<div style="font-family:'Noto Sans KR', 'Noto Sans CJK KR', 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif;color:#222222;font-size:16px;line-height:1.85;max-width:720px;margin:0 auto;padding:12px;">
+<h1 style="word-break:keep-all;font-size:28px;line-height:1.4;font-weight:800;color:#1F3A5F;margin:8px 0 24px;">연말정산 카드 공제, 같은 2,250만 원 쓰고도 세금 혜택이 2배 차이 나는 이유 (2026 자녀 한도 개편)</h1>
+<p style="word-break:keep-all;margin:0 0 16px;">안녕하세요, 경제 에디터 한결이에요. 혹시 12월이 다 지나가는 지금도 &quot;신용카드부터 채우고 나중에 체크카드로 갈아타야 한다&quot;는 말만 믿고 결제 순서 때문에 고민하고 계신가요?</p>
+<p style="word-break:keep-all;margin:0 0 16px;">같은 연봉에 같은 2,250만 원을 썼는데도 카드 조합 하나만으로 소득공제는 <strong>150만 원에서 300만 원으로 정확히 2배</strong>, 예상 절세액은 <strong>24만 7,500원</strong>까지 벌어져요. 게다가 2026년 사용분부터는 <strong>자녀 수에 따라 기본 한도가 최대 100만 원</strong>까지 넓어져서, 지금 숫자를 한 번만 점검해도 12월 남은 3주 소비 전략이 완전히 달라져요.</p>
+<p style="word-break:keep-all;margin:0 0 16px;">3줄 요약</p>
+<ul style="word-break:keep-all;margin:0 0 16px;padding-left:24px;"><li style="word-break:keep-all;margin:4px 0;">✓ 연말정산 카드 공제는 &#x27;먼저 결제한 순서&#x27;가 아니라 &#x27;공제율이 낮은 수단부터&#x27; 총급여 25% 문턱을 채우는 구조예요.</li><li style="word-break:keep-all;margin:4px 0;">✓ 총급여 25%를 넘긴 금액부터는 신용카드(15%)보다 체크카드·현금영수증(30%)이 공제율이 정확히 2배 높아요.</li><li style="word-break:keep-all;margin:4px 0;">✓ 2026년 사용분부터 자녀 수별 기본 한도가 확대되니, 12월이 끝나기 전에 홈택스 &#x27;연말정산 미리보기&#x27;에서 1~9월 사용액부터 확인해 보세요.</li></ul>
+<div style="margin:20px 0;padding:18px 16px;border:2px dashed #9aa5b8;border-radius:10px;background:#fafbfd;text-align:center;color:#555;font-size:14px;"><div style="font-weight:700;color:#333;">📷 이미지 삽입 위치</div><div style="margin-top:6px;">에디터에서 <strong>assets/card_00_cover.png</strong> 파일을 올려 주세요</div><div style="margin-top:6px;color:#777;">커버 카드: 같은 2,250만 원 쓰고도 카드 공제 2배 차이?</div></div>
+<hr style="border:0;border-top:1px solid #d9dde5;margin:32px 0;">
+<h2 style="word-break:keep-all;font-size:22px;line-height:1.45;font-weight:800;color:#1F3A5F;margin:44px 0 16px;padding-left:12px;border-left:6px solid #E4572E;">01 같은 2,250만 원, 왜 공제액은 2배 차이 날까요?</h2>
+<p style="word-break:keep-all;margin:0 0 16px;">총급여 <strong>5,000만 원</strong>인 직장인이 1년 동안 똑같이 <strong>2,250만 원</strong>(월평균 약 187.5만 원)을 썼을 때, 결제 수단 조합에 따른 소득공제액과 예상 절세액을 비교해 봤어요. (기준: 조세특례제한법 제126조의2, 2026-12-09 확인)</p>
+<table style="border-collapse:collapse;width:100%;margin:12px 0 20px;font-size:15px;"><thead><tr><th style="border:1px solid #cfd5df;background:#1F3A5F;color:#ffffff;padding:9px 10px;font-weight:700;text-align:left;">구분</th><th style="border:1px solid #cfd5df;background:#1F3A5F;color:#ffffff;padding:9px 10px;font-weight:700;text-align:right;">A. 신용카드만 사용</th><th style="border:1px solid #cfd5df;background:#1F3A5F;color:#ffffff;padding:9px 10px;font-weight:700;text-align:right;">B. 25%까지 신용 + 초과분 체크카드</th><th style="border:1px solid #cfd5df;background:#1F3A5F;color:#ffffff;padding:9px 10px;font-weight:700;text-align:right;">차이 (B − A)</th></tr></thead><tbody><tr><td style="border:1px solid #cfd5df;padding:9px 10px;vertical-align:top;text-align:left;">총급여 (25% 문턱)</td><td style="border:1px solid #cfd5df;padding:9px 10px;vertical-align:top;text-align:right;">5,000만 원 (1,250만 원)</td><td style="border:1px solid #cfd5df;padding:9px 10px;vertical-align:top;text-align:right;">5,000만 원 (1,250만 원)</td><td style="border:1px solid #cfd5df;padding:9px 10px;vertical-align:top;text-align:right;">동일</td></tr><tr><td style="border:1px solid #cfd5df;padding:9px 10px;vertical-align:top;text-align:left;">연간 총 카드 사용액</td><td style="border:1px solid #cfd5df;padding:9px 10px;vertical-align:top;text-align:right;">2,250만 원</td><td style="border:1px solid #cfd5df;padding:9px 10px;vertical-align:top;text-align:right;">2,250만 원</td><td style="border:1px solid #cfd5df;padding:9px 10px;vertical-align:top;text-align:right;">동일</td></tr><tr><td style="border:1px solid #cfd5df;padding:9px 10px;vertical-align:top;text-align:left;">문턱 초과 사용액</td><td style="border:1px solid #cfd5df;padding:9px 10px;vertical-align:top;text-align:right;">1,000만 원 (전액 신용 15%)</td><td style="border:1px solid #cfd5df;padding:9px 10px;vertical-align:top;text-align:right;">1,000만 원 (전액 체크 30%)</td><td style="border:1px solid #cfd5df;padding:9px 10px;vertical-align:top;text-align:right;">공제율 2.0배</td></tr><tr><td style="border:1px solid #cfd5df;padding:9px 10px;vertical-align:top;text-align:left;"><strong>산출 소득공제액</strong></td><td style="border:1px solid #cfd5df;padding:9px 10px;vertical-align:top;text-align:right;"><strong>150만 원</strong></td><td style="border:1px solid #cfd5df;padding:9px 10px;vertical-align:top;text-align:right;"><strong>300만 원</strong></td><td style="border:1px solid #cfd5df;padding:9px 10px;vertical-align:top;text-align:right;"><strong>+150만 원 (2.0배)</strong></td></tr><tr><td style="border:1px solid #cfd5df;padding:9px 10px;vertical-align:top;text-align:left;"><strong>예상 절세액 (한계세율 16.5% 가정)</strong></td><td style="border:1px solid #cfd5df;padding:9px 10px;vertical-align:top;text-align:right;"><strong>24만 7,500원</strong></td><td style="border:1px solid #cfd5df;padding:9px 10px;vertical-align:top;text-align:right;"><strong>49만 5,000원</strong></td><td style="border:1px solid #cfd5df;padding:9px 10px;vertical-align:top;text-align:right;"><strong>+24만 7,500원</strong></td></tr></tbody></table>
+<p style="word-break:keep-all;margin:0 0 16px;"><em>이 자료로 알 수 없는 것: 개인별 기존 소득공제·세액공제 규모에 따라 실제 적용되는 과세표준 세율 구간과 최종 결정세액(실제 통장에 들어오는 환급액)은 달라질 수 있어요.</em></p>
+<div style="margin:20px 0;padding:18px 16px;border:2px dashed #9aa5b8;border-radius:10px;background:#fafbfd;text-align:center;color:#555;font-size:14px;"><div style="font-weight:700;color:#333;">📷 이미지 삽입 위치</div><div style="margin-top:6px;">에디터에서 <strong>assets/card_01_order.png</strong> 파일을 올려 주세요</div><div style="margin-top:6px;color:#777;">카드 1/4: 결제 순서가 아니라 공제율 순서</div></div>
+<div style="margin:20px 0;padding:18px 16px;border:2px dashed #9aa5b8;border-radius:10px;background:#fafbfd;text-align:center;color:#555;font-size:14px;"><div style="font-weight:700;color:#333;">📷 이미지 삽입 위치</div><div style="margin-top:6px;">에디터에서 <strong>assets/card_02_double.png</strong> 파일을 올려 주세요</div><div style="margin-top:6px;color:#777;">카드 2/4: 같은 2,250만 원, 절세 24.7만 원 차이</div></div>
+<p style="word-break:keep-all;margin:0 0 16px;">여기서 가장 많이 오해하는 포인트가 하나 있어요. <strong>&quot;1~6월에 체크카드를 먼저 써버렸으면 손해 아닌가요?&quot;</strong>라는 질문이에요.</p>
+<p style="word-break:keep-all;margin:0 0 16px;">결론부터 말씀드리면 <strong>손해가 아니에요.</strong> 국세청 연말정산 시스템은 카드를 긁은 날짜 순서대로 문턱을 채우지 않아요. 1년 전체 사용액을 합산한 뒤, <strong>공제율이 가장 낮은 신용카드(15%) 사용분부터 25% 문턱에 우선 배정</strong>해 줘요. 덕분에 상반기에 체크카드를 썼든 하반기에 썼든, 연간 기준으로 신용카드가 25% 이상이라면 체크카드 사용분은 온전히 30% 공제율을 적용받을 수 있어요.</p>
+<hr style="border:0;border-top:1px solid #d9dde5;margin:32px 0;">
+<h2 style="word-break:keep-all;font-size:22px;line-height:1.45;font-weight:800;color:#1F3A5F;margin:44px 0 16px;padding-left:12px;border-left:6px solid #E4572E;">02 2026년 달라진 핵심 · 자녀 수에 따라 한도가 최대 400만 원까지</h2>
+<div style="margin:20px 0;padding:18px 16px;border:2px dashed #9aa5b8;border-radius:10px;background:#fafbfd;text-align:center;color:#555;font-size:14px;"><div style="font-weight:700;color:#333;">📷 이미지 삽입 위치</div><div style="margin-top:6px;">에디터에서 <strong>assets/card_03_children.png</strong> 파일을 올려 주세요</div><div style="margin-top:6px;color:#777;">카드 3/4: 2026년 자녀 수별 한도 최대 400만 원</div></div>
+<p style="word-break:keep-all;margin:0 0 16px;">&quot;어차피 300만 원 한도 다 채웠는데 더 신경 쓸 필요 없지 않나요?&quot;라고 생각하셨다면 올해 규정을 꼭 확인하셔야 해요.</p>
+<p style="word-break:keep-all;margin:0 0 16px;"><strong>2026년 1월 1일 이후 사용분</strong>부터는 기본공제 대상 자녀(20세 이하 등 요건 충족) 수에 따라 카드 소득공제 <strong>기본 한도</strong>가 최대 100만 원까지 올라가요. (출처: 국가법령정보센터 조세특례제한법 제126조의2, 2026-12-09 확인)</p>
+<table style="border-collapse:collapse;width:100%;margin:12px 0 20px;font-size:15px;"><thead><tr><th style="border:1px solid #cfd5df;background:#1F3A5F;color:#ffffff;padding:9px 10px;font-weight:700;text-align:left;">총급여 구간</th><th style="border:1px solid #cfd5df;background:#1F3A5F;color:#ffffff;padding:9px 10px;font-weight:700;text-align:right;">자녀 없음</th><th style="border:1px solid #cfd5df;background:#1F3A5F;color:#ffffff;padding:9px 10px;font-weight:700;text-align:right;">자녀 1명</th><th style="border:1px solid #cfd5df;background:#1F3A5F;color:#ffffff;padding:9px 10px;font-weight:700;text-align:right;">자녀 2명 이상</th></tr></thead><tbody><tr><td style="border:1px solid #cfd5df;padding:9px 10px;vertical-align:top;text-align:left;"><strong>총급여 7,000만 원 이하</strong></td><td style="border:1px solid #cfd5df;padding:9px 10px;vertical-align:top;text-align:right;">300만 원</td><td style="border:1px solid #cfd5df;padding:9px 10px;vertical-align:top;text-align:right;"><strong>350만 원</strong> (+50만 원)</td><td style="border:1px solid #cfd5df;padding:9px 10px;vertical-align:top;text-align:right;"><strong>400만 원</strong> (+100만 원)</td></tr><tr><td style="border:1px solid #cfd5df;padding:9px 10px;vertical-align:top;text-align:left;"><strong>총급여 7,000만 원 초과</strong></td><td style="border:1px solid #cfd5df;padding:9px 10px;vertical-align:top;text-align:right;">250만 원</td><td style="border:1px solid #cfd5df;padding:9px 10px;vertical-align:top;text-align:right;"><strong>275만 원</strong> (+25만 원)</td><td style="border:1px solid #cfd5df;padding:9px 10px;vertical-align:top;text-align:right;"><strong>300만 원</strong> (+50만 원)</td></tr></tbody></table>
+<p style="word-break:keep-all;margin:0 0 16px;"><em>이 자료로 알 수 없는 것: 자녀 외 배우자·부모님 등 다른 부양가족의 카드 합산 여부나 맞벌이 부부 중 어느 쪽으로 기본공제를 몰아주는 것이 유리한지는 가구별 소득 구조에 따라 별도 계산이 필요해요.</em></p>
+<p style="word-break:keep-all;margin:0 0 16px;">숫자로 체감해 볼까요? 총급여 5,000만 원에 <strong>자녀가 2명</strong>인 직장인이 연간 2,600만 원(신용 1,250만 원 + 체크 1,350만 원)을 썼다면 산출 공제액은 405만 원이 돼요. 예전 한도(300만 원)였다면 105만 원이 그냥 버려졌겠지만, 2026년 개편 한도(400만 원) 덕분에 <strong>소득공제 100만 원을 더 인정받아 세금을 16만 5,000원 추가로 아낄 수 있어요.</strong> (한계세율 16.5% 가정)</p>
+<p style="word-break:keep-all;margin:0 0 16px;">여기에 기본 한도와는 별도로 <strong>전통시장(40%)·대중교통(40%)·문화체육시설(30%, 총급여 7,000만 원 이하)</strong> 사용분은 추가 한도(총급여 7,000만 원 이하 항목별 각 100만 원씩 최대 300만 원, 초과 시 전통시장·대중교통 합산 최대 200만 원)가 따로 열려 있어요.</p>
+<hr style="border:0;border-top:1px solid #d9dde5;margin:32px 0;">
+<h2 style="word-break:keep-all;font-size:22px;line-height:1.45;font-weight:800;color:#1F3A5F;margin:44px 0 16px;padding-left:12px;border-left:6px solid #E4572E;">03 12월 남은 3주, 내가 바로 확인하는 방법 3단계</h2>
+<p style="word-break:keep-all;margin:0 0 16px;">지금 당장 5분만 투자하면 남은 12월 동안 어떤 카드를 꺼내야 할지 답이 나와요. (출처: 국세청 홈택스, 2026-12-09 확인)</p>
+<div style="margin:20px 0;padding:18px 16px;border:2px dashed #9aa5b8;border-radius:10px;background:#fafbfd;text-align:center;color:#555;font-size:14px;"><div style="font-weight:700;color:#333;">📷 이미지 삽입 위치</div><div style="margin-top:6px;">에디터에서 <strong>assets/card_04_action.png</strong> 파일을 올려 주세요</div><div style="margin-top:6px;color:#777;">카드 4/4: 12월 끝나기 전 5분 점검 3단계</div></div>
+<ol style="word-break:keep-all;margin:0 0 16px;padding-left:24px;"><li style="word-break:keep-all;margin:4px 0;"><strong>홈택스 접속</strong>: <code style="padding:1px 5px;border-radius:4px;background:#eef1f6;font-family:Consolas,monospace;font-size:14px;">장려금·연말정산·기부금</code> → <code style="padding:1px 5px;border-radius:4px;background:#eef1f6;font-family:Consolas,monospace;font-size:14px;">편리한 연말정산</code> → <code style="padding:1px 5px;border-radius:4px;background:#eef1f6;font-family:Consolas,monospace;font-size:14px;">연말정산 미리보기</code>로 들어가요.</li><li style="word-break:keep-all;margin:4px 0;"><strong>1~9월 실제 사용액 확인</strong>: 시스템에 자동으로 불러와진 1~9월 신용·체크카드·현금영수증 내역에 10~12월 예상 지출을 더해 <strong>내 총급여 25%를 넘겼는지</strong> 체크해요.</li><li style="word-break:keep-all;margin:4px 0;"><strong>구간별 12월 결제 카드 고정</strong>:<ul style="word-break:keep-all;margin:0 0 16px;padding-left:24px;"><li style="word-break:keep-all;margin:4px 0;"><strong>아직 25% 미만이라면</strong>: 남은 지출은 할인·적립 혜택이 좋은 신용카드를 그대로 써도 공제 손해가 없어요.</li><li style="word-break:keep-all;margin:4px 0;"><strong>이미 25%를 넘겼고 기본 한도가 남았다면</strong>: 12월 남은 결제는 <strong>체크카드나 현금영수증(30%)</strong>으로 바꾸는 게 유리해요.</li><li style="word-break:keep-all;margin:4px 0;"><strong>기본 한도까지 꽉 찼다면</strong>: 장보기는 <strong>전통시장(40%)</strong>, 이동은 <strong>대중교통(40%)</strong>, 도서·공연·수영장·헬스장 이용 시 <strong>문화체육비(30%, 7,000만 원 이하)</strong> 추가 한도를 노려보세요.</li></ul></li></ol>
+<hr style="border:0;border-top:1px solid #d9dde5;margin:32px 0;">
+<h2 style="word-break:keep-all;font-size:22px;line-height:1.45;font-weight:800;color:#1F3A5F;margin:44px 0 16px;padding-left:12px;border-left:6px solid #E4572E;">04 해석과 내 생각</h2>
+<p style="word-break:keep-all;margin:0 0 16px;">카드 소득공제 글이 나올 때마다 &quot;체크카드만 쓰세요&quot;라는 조언을 자주 보게 돼요. 하지만 숫자를 펼쳐놓고 보면 꼭 그렇지는 않아요.</p>
+<p style="word-break:keep-all;margin:0 0 16px;">총급여 5,000만 원 직장인이 25% 문턱(1,250만 원)을 채우는 동안에는 신용카드든 체크카드든 어차피 소득공제가 0원이에요. 이 구간에서는 연회비 대비 적립·할인율이 2~3%(가정) 나오는 신용카드를 써서 25만~37.5만 원가량의 혜택을 먼저 챙기는 편이 훨씬 합리적이에요.</p>
+<p style="word-break:keep-all;margin:0 0 16px;">반대로 25% 문턱을 넘긴 순간부터는 얘기가 달라져요. 한계세율 16.5% 구간 기준으로 체크카드(30%)는 신용카드(15%)보다 <strong>15%p × 16.5% = 약 2.48%의 추가 확정 수익률</strong>을 만들어 주는 셈이거든요. 결국 가장 똑똑한 전략은 &#x27;연간 소비가 25%를 넘는 시점&#x27;을 홈택스로 딱 한 번 확인해 두고, 그 전에는 신용카드 혜택을, 그 후에는 체크카드·전통시장 공제율을 챙기는 이원화예요.</p>
+<hr style="border:0;border-top:1px solid #d9dde5;margin:32px 0;">
+<h2 style="word-break:keep-all;font-size:22px;line-height:1.45;font-weight:800;color:#1F3A5F;margin:44px 0 16px;padding-left:12px;border-left:6px solid #E4572E;">05 자주 묻는 질문</h2>
+<p style="word-break:keep-all;margin:0 0 16px;"><strong>Q. 12월 31일에 결제한 금액도 2026년 공제에 들어가나요?</strong><br>네, 결제일(신용카드 할부는 최초 구입 시점 기준)로 2026년 1월 1일~12월 31일 사용분이 2026년 귀속(2027년 초 연말정산) 대상이 돼요. 다만 연말 말일 결제는 가맹점 매입 처리 시점에 따라 다음 해로 넘어갈 수 있으니 영수증과 카드사 명세서를 확인하는 편이 안전해요.</p>
+<p style="word-break:keep-all;margin:0 0 16px;"><strong>Q. 맞벌이 부부는 카드를 한 사람 명의로 몰아쓰는 게 유리한가요?</strong><br>항상 유리하지는 않아요. 총급여가 낮은 쪽은 25% 문턱이 낮아 공제를 빨리 시작할 수 있지만, 반대로 적용되는 한계세율도 낮을 수 있어요. 홈택스 연말정산 미리보기에서 두 사람의 25% 문턱과 세율 구간을 함께 놓고 비교해 보는 것이 가장 정확해요.</p>
+<p style="word-break:keep-all;margin:0 0 16px;"><strong>Q. 연말정산 미리보기 서비스는 언제까지 쓸 수 있나요?</strong><br>보통 10월 말부터 12월 중순까지 운영되고, 이후 실제 증빙을 제출하는 &#x27;연말정산 간소화 서비스&#x27;는 다음 해 1월 중순에 열려요. 미리보기가 닫히기 전에 1~9월 누적액을 한 번 캡처해 두면 12월 지출 계획 세우기가 훨씬 편해요.</p>
+<hr style="border:0;border-top:1px solid #d9dde5;margin:32px 0;">
+<h2 style="word-break:keep-all;font-size:22px;line-height:1.45;font-weight:800;color:#1F3A5F;margin:44px 0 16px;padding-left:12px;border-left:6px solid #E4572E;">자료와 확인 범위</h2>
+<p style="word-break:keep-all;margin:0 0 16px;">2026-12-09 확인</p>
+<ul style="word-break:keep-all;margin:0 0 16px;padding-left:24px;"><li style="word-break:keep-all;margin:4px 0;">국가법령정보센터 — 조세특례제한법 제126조의2 (https://www.law.go.kr/법령/조세특례제한법/제126조의2)</li><li style="word-break:keep-all;margin:4px 0;">국세청 홈택스 — 연말정산 미리보기 서비스 (https://www.hometax.go.kr)</li><li style="word-break:keep-all;margin:4px 0;">국세청 — 근로소득 연말정산 종합안내 (https://www.nts.go.kr)</li></ul>
+<blockquote style="word-break:keep-all;margin:20px 0;padding:14px 18px;border-left:4px solid #1F3A5F;background:#f4f6fa;color:#444;font-size:15px;">이 글은 정보 제공용이며 특정 상품의 매수·매도를 권유하지 않습니다.</blockquote>
+<p style="word-break:keep-all;margin:0 0 16px;">태그: 연말정산 카드 공제, 신용카드 체크카드 비율, 2026 연말정산, 자녀 소득공제 한도, 홈택스 연말정산 미리보기, 직장인 절세</p>
+</div>
+</div></body></html>
