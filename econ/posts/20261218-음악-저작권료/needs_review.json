@@ -1,0 +1,6 @@
+{
+  "warnings": [
+    "C-FMT: card_01_numbers right:value 13자(한도 8); card_03_story2 body 80자(한도 70) (경고) → 고칠 곳: 카드(불렛 수·커버 줄·heading 길이)",
+    "V1: cut1: 공개 허용 밖 숫자 11위 (['N7']) → 고칠 곳: 비트 1(제목·커버·컷 1)"
+  ]
+}
