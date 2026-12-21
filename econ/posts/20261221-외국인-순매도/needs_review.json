@@ -1,0 +1,5 @@
+{
+  "warnings": [
+    "C-FMT: card_03_story2 body 88자(한도 70); card_04_story3 body 90자(한도 70); card_02_story1 body 80자(한도 70) (경고) → 고칠 곳: 카드(불렛 수·커버 줄·heading 길이)"
+  ]
+}
