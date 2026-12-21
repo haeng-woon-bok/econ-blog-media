@@ -1,0 +1,6 @@
+{
+  "warnings": [
+    "V3: 인접 claim 최대 유사도 0.797 ≥ 0.6 → 고칠 곳: mechanism(단계별 because)",
+    "V3: 인접 claim 최대 유사도 0.797 ≥ 0.6"
+  ]
+}
