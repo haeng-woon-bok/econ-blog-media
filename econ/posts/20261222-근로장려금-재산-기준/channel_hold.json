@@ -1,0 +1,14 @@
+{
+  "held": [
+    "short"
+  ],
+  "reasons": [
+    {
+      "rule": "S-P13",
+      "channels": [
+        "short"
+      ],
+      "text": "1억, 2억"
+    }
+  ]
+}
