@@ -1,14 +1,4 @@
 {
-  "held": [
-    "short"
-  ],
-  "reasons": [
-    {
-      "rule": "S-P13",
-      "channels": [
-        "short"
-      ],
-      "text": "10억, 1억"
-    }
-  ]
+  "held": [],
+  "reasons": []
 }
