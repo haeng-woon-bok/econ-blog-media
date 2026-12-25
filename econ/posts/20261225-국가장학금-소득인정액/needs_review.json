@@ -1,8 +1,3 @@
 {
-  "warnings": [
-    "C-FMT: card_06_check conclusion 32자(한도 24) → 고칠 곳: 카드(불렛 수·커버 줄·heading 길이)",
-    "B-P13: 블로그 단위 누락 ['5억', '5억']",
-    "V1: hook.question: 원장 밖 숫자 0원; cover_lines: 원장 밖 숫자 0원 → 고칠 곳: 비트 1(제목·커버·컷 1)",
-    "V1: hook.question: 원장 밖 숫자 0원; cover_lines: 원장 밖 숫자 0원"
-  ]
+  "warnings": []
 }
